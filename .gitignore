@@ -1,0 +1,15 @@
+
+# Données locales et informations confidentielles
+data/*
+!data/.gitkeep
+
+# Fichiers sensibles
+.env
+.env.*
+!.env.example
+*.log
+
+# Dépendances et fichiers temporaires
+node_modules/
+.DS_Store
+Thumbs.db
